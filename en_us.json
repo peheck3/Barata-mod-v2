@@ -1,0 +1,12 @@
+{
+  "entity.baratas.cockroach": "Cockroach",
+  "entity.baratas.giant_cockroach": "Giant Cockroach",
+  "entity.baratas.flying_cockroach": "Flying Cockroach",
+  "entity.baratas.jumping_cockroach": "Jumping Cockroach",
+  "item.baratas.cockroach_spawn_egg": "Cockroach Spawn Egg",
+  "item.baratas.giant_cockroach_spawn_egg": "Giant Cockroach Spawn Egg",
+  "item.baratas.flying_cockroach_spawn_egg": "Flying Cockroach Spawn Egg",
+  "item.baratas.jumping_cockroach_spawn_egg": "Jumping Cockroach Spawn Egg",
+  "item.baratas.roach_shell": "Roach Shell",
+  "item.baratas.roach_wing": "Roach Wing"
+}

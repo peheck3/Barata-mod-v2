@@ -1,0 +1,12 @@
+{
+  "entity.baratas.cockroach": "Barata",
+  "entity.baratas.giant_cockroach": "Barata Gigante",
+  "entity.baratas.flying_cockroach": "Barata Voadora",
+  "entity.baratas.jumping_cockroach": "Barata Saltadora",
+  "item.baratas.cockroach_spawn_egg": "Ovo gerador de Barata",
+  "item.baratas.giant_cockroach_spawn_egg": "Ovo gerador de Barata Gigante",
+  "item.baratas.flying_cockroach_spawn_egg": "Ovo gerador de Barata Voadora",
+  "item.baratas.jumping_cockroach_spawn_egg": "Ovo gerador de Barata Saltadora",
+  "item.baratas.roach_shell": "Carapaça de Barata",
+  "item.baratas.roach_wing": "Asa de Barata"
+}
